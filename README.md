@@ -1,6 +1,6 @@
 # Hourly Energy Demand Forecasting & Grid Operations Console (v1)
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://YOUR-APP-NAME.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://hourly-energy-demand-forecasting.streamlit.app)
 
 End-to-end hourly electricity load forecasting pipeline and interactive **Grid Operations Console** built on **PJM East Interconnection (`PJME_hourly.csv`)** grid demand data. Engineered with strict temporal hygiene: DuckDB SQL deduplication & window profiling, 31 strictly causal features verified against target leakage, 5-fold expanding-window `TimeSeriesSplit` cross-validation, an untouched 8,760-hour (1-year) holdout, and live multi-step recursive inference.
 
